@@ -1,6 +1,6 @@
 # KubeCon NA 2026 Map (unofficial)
 
-An unofficial map of KubeCon + CloudNativeCon North America 2026 recordings: 160 talks grouped into 11 themes, each with a short summary and five timestamped moments that jump straight into the YouTube recording.
+An unofficial map of KubeCon + CloudNativeCon North America 2026 recordings: 435 talks grouped into 11 themes, each with a short summary and five timestamped moments that jump straight into the YouTube recording.
 
 Live site: https://saiyam1814.github.io/kubecon-na-2026/
 
