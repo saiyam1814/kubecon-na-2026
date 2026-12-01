@@ -32,26 +32,42 @@
 <!-- kubecon-map:generated-guide-page -->
 <a class="back-link" href="../guides.html">← All topic guides</a>
 <section class="guide-heading"><p class="eyebrow">GUIDED CATCH-UP · 4 STOPS</p>
-<h1>Kubernetes security</h1><p>For Platform engineer · SRE.</p>
+<h1>Kubernetes security</h1><p>For Platform engineer · SRE · Security engineer.</p>
 <p>Follow the numbered stops from foundations to deep dives, not a ranking. Reasons and moment descriptions are verbatim excerpts from the linked talk notes.</p>
 <a class="primary-link" href="#short-route">Only 30 minutes? Take the 25m 58s route&nbsp;↓</a>
 <p><a href="#full-route">Or follow the full path</a></p></section>
 <section id="short-route" class="short-route" aria-labelledby="short-heading"><p class="eyebrow">THE SHORT VERSION</p>
 <h2 id="short-heading">25m 58s of selected moments</h2>
 <p class="muted">This budget adds the intervals below, not full recording lengths. YouTube opens at each start; stop at the shown boundary. Links do not auto-stop playback.</p>
-<ol class="short-stops"><li class="route-card"><p class="eyebrow">STOP 1 · 7m 49s</p>
+<nav class="clip-picker" aria-labelledby="clip-heading"><h3 id="clip-heading">Jump straight to a clip</h3>
+<p class="muted">Choose by talk title, or follow the numbered learning order. Select a title to read its clip notes.</p>
+<ol class="clip-index"><li><div><a class="clip-title" href="#clip-1">1. Open Policy Agent. (OPA) Intro &amp; Deep Dive</a>
+<span class="clip-budget">7m 49s clip · stop at 8:42</span></div>
+<a class="timestamp clip-watch" href="https://www.youtube.com/watch?v=hAPMuBgV1Go&amp;t=53s"
+aria-label="Watch 0:53 in Open Policy Agent. (OPA) Intro &amp; Deep Dive">Watch 0:53 <span aria-hidden="true">↗</span></a></li><li><div><a class="clip-title" href="#clip-2">2. RBAC as a Platform Capability: Applying Platform Engineering to Kubernetes Access</a>
+<span class="clip-budget">2m 31s clip · stop at 11:38</span></div>
+<a class="timestamp clip-watch" href="https://www.youtube.com/watch?v=HSiElMCPZmA&amp;t=547s"
+aria-label="Watch 9:07 in RBAC as a Platform Capability: Applying Platform Engineering to Kubernetes Access">Watch 9:07 <span aria-hidden="true">↗</span></a></li><li><div><a class="clip-title" href="#clip-3">3. Why Your Monitoring Stack is a Security Risk</a>
+<span class="clip-budget">12m 18s clip · stop at 16:33</span></div>
+<a class="timestamp clip-watch" href="https://www.youtube.com/watch?v=L2HAZET3J9o&amp;t=255s"
+aria-label="Watch 4:15 in Why Your Monitoring Stack is a Security Risk">Watch 4:15 <span aria-hidden="true">↗</span></a></li><li><div><a class="clip-title" href="#clip-4">4. Falco Never Flies Alone: Runtime Security as an Ecosystem</a>
+<span class="clip-budget">3m 20s clip · stop at 19:55</span></div>
+<a class="timestamp clip-watch" href="https://www.youtube.com/watch?v=p0OmSLcJMqY&amp;t=995s"
+aria-label="Watch 16:35 in Falco Never Flies Alone: Runtime Security as an Ecosystem">Watch 16:35 <span aria-hidden="true">↗</span></a></li></ol></nav>
+<h3>Clip notes</h3>
+<ol class="short-stops"><li id="clip-1" class="route-card"><p class="eyebrow">STOP 1 · 7m 49s</p>
 <h3><a href="#step-1">Open Policy Agent. (OPA) Intro &amp; Deep Dive</a></h3>
 <p class="clip-window"><a class="timestamp" href="https://www.youtube.com/watch?v=hAPMuBgV1Go&amp;t=53s">Start 0:53</a>
 <span>Stop at <strong>8:42</strong></span></p>
-<p data-note-video="hAPMuBgV1Go" data-note-seconds="53">Spaink describes the problem OPA targets: policy scattered across enforcement points owned by different teams, so nobody can easily answer what the policy is.</p></li><li class="route-card"><p class="eyebrow">STOP 2 · 2m 31s</p>
+<p data-note-video="hAPMuBgV1Go" data-note-seconds="53">Spaink describes the problem OPA targets: policy scattered across enforcement points owned by different teams, so nobody can easily answer what the policy is.</p></li><li id="clip-2" class="route-card"><p class="eyebrow">STOP 2 · 2m 31s</p>
 <h3><a href="#step-2">RBAC as a Platform Capability: Applying Platform Engineering to Kubernetes Access</a></h3>
 <p class="clip-window"><a class="timestamp" href="https://www.youtube.com/watch?v=HSiElMCPZmA&amp;t=547s">Start 9:07</a>
 <span>Stop at <strong>11:38</strong></span></p>
-<p data-note-video="HSiElMCPZmA" data-note-seconds="547">The speakers distinguish the resource that declares namespace configuration from the resource that declares who should have access and what permissions they receive.</p></li><li class="route-card"><p class="eyebrow">STOP 3 · 12m 18s</p>
+<p data-note-video="HSiElMCPZmA" data-note-seconds="547">The speakers distinguish the resource that declares namespace configuration from the resource that declares who should have access and what permissions they receive.</p></li><li id="clip-3" class="route-card"><p class="eyebrow">STOP 3 · 12m 18s</p>
 <h3><a href="#step-3">Why Your Monitoring Stack is a Security Risk</a></h3>
 <p class="clip-window"><a class="timestamp" href="https://www.youtube.com/watch?v=L2HAZET3J9o&amp;t=255s">Start 4:15</a>
 <span>Stop at <strong>16:33</strong></span></p>
-<p data-note-video="L2HAZET3J9o" data-note-seconds="255">The speakers warn that a role granted for a simple health check can also authorize far more sensitive kubelet operations.</p></li><li class="route-card"><p class="eyebrow">STOP 4 · 3m 20s</p>
+<p data-note-video="L2HAZET3J9o" data-note-seconds="255">The speakers warn that a role granted for a simple health check can also authorize far more sensitive kubelet operations.</p></li><li id="clip-4" class="route-card"><p class="eyebrow">STOP 4 · 3m 20s</p>
 <h3><a href="#step-4">Falco Never Flies Alone: Runtime Security as an Ecosystem</a></h3>
 <p class="clip-window"><a class="timestamp" href="https://www.youtube.com/watch?v=p0OmSLcJMqY&amp;t=995s">Start 16:35</a>
 <span>Stop at <strong>19:55</strong></span></p>
