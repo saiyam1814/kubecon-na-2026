@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Intelligent AI/ML Workload Placement At Scale: Unifying Kueue and Kyverno | KubeCon NA 2026 Map</title>
+<link rel="stylesheet" href="../style.css">
+<script src="../appearance.js"></script>
+<script src="../browse.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header shell">
+  <div class="brand-group"><a class="brand" href="../index.html">KubeCon NA 2026 Map</a><span class="unofficial">Unofficial</span></div>
+  <div class="header-actions">
+  <nav aria-label="Browse talks">
+    <a href="../guides.html">Start here</a>
+    <a href="../index.html#library">All talks</a>
+    <a href="../tracks.html">By track</a>
+    <a href="../themes.html">By theme</a>
+    <a href="../technologies.html">By technology</a>
+    <a href="../index.html#projects">Projects</a>
+  </nav>
+  <label class="appearance" hidden>Appearance
+    <select id="appearance" aria-label="Color mode"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
+  </label>
+  </div>
+</header>
+<main id="main" class="shell">
+<article class="talk-detail"><a class="back-link" href="../index.html#library">← All talks</a>
+<div class="detail-eyebrow"><span class="tag track-tag track-7">KyvernoCon</span></div>
+<h1>Intelligent AI/ML Workload Placement At Scale: Unifying Kueue and Kyverno</h1>
+<dl class="metadata">
+<div><dt>Speakers</dt><dd>Saurabh Garg</dd></div>
+<div><dt>Track</dt><dd>KyvernoCon</dd></div>
+<div><dt>Topic</dt><dd>AI workload placement</dd></div>
+<div><dt>Themes</dt><dd><a class="tag theme-tag" href="../index.html?theme=Accelerators%20and%20workload%20scheduling#library">Accelerators and workload scheduling</a><a class="tag theme-tag" href="../index.html?theme=Security%2C%20identity%20and%20policy#library">Security, identity and policy</a></dd></div>
+<div><dt>Demo</dt><dd>No</dd></div>
+<div><dt>Scheduled slot</dt><dd>25 minutes (not video runtime)</dd></div>
+<div><dt>Level</dt><dd>Not listed</dd></div>
+<div><dt>Session type</dt><dd>Session</dd></div>
+</dl>
+<p class="talk-links"><a href="https://www.youtube.com/watch?v=3UKWm4F53yM">Watch the full talk on YouTube</a> · <a href="https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/schedule/?id=1334816">Schedule</a></p>
+<section><h2>Talk summary</h2><p>Saurabh Garg separates dispatch, which he describes as fitting a batch workload onto available compute, from placement, which he describes as business requirements such as data locality, time-of-day sharing, budgets and network interfaces. He walks through an architecture in which Metaflow submits jobs, Kyverno CEL policies validate their labels against queue conditions held in a ConfigMap, and Kueue admits them against quota and resource flavors, which he says needs no custom controller.</p><aside class="watch-callout"><strong>Watch this if:</strong><p>you run shared GPU clusters and want team, branch or time-of-day placement rules enforced at admission without writing a controller.</p></aside></section>
+<section><h2>Key points from the speaker</h2><ol class="key-points"><li><a class="timestamp" href="https://www.youtube.com/watch?v=3UKWm4F53yM&amp;t=106s" aria-label="Watch at 1:46">1:46</a> <span>Garg says H100 rental prices went from about $2 an hour in January 2025 to about $2.90 most recently, which he calls a 45% year-on-year rise, and argues that every idle instance is a hit to the bottom line.</span></li><li><a class="timestamp" href="https://www.youtube.com/watch?v=3UKWm4F53yM&amp;t=209s" aria-label="Watch at 3:29">3:29</a> <span>He says dispatch schedules submitted batch workloads on compute by fitment and availability, while placement is driven by business requirements such as data locality, time-of-day sharing between teams, dollar budgets and specialized network interfaces.</span></li><li><a class="timestamp" href="https://www.youtube.com/watch?v=3UKWm4F53yM&amp;t=335s" aria-label="Watch at 5:35">5:35</a> <span>He lays out the architecture as Metaflow tasks fronted by Kyverno CEL policies, followed by Kueue and then the cluster, and says intent and enforcement are both policy that is versioned, auditable and needs no custom controller code.</span></li><li><a class="timestamp" href="https://www.youtube.com/watch?v=3UKWm4F53yM&amp;t=638s" aria-label="Watch at 10:38">10:38</a> <span>He describes a platform team keeping node group properties in a ConfigMap that feeds Kyverno validating policies, which encode queue conditions as CEL rules and check job labels at admission, and says time of day, on-demand versus spot flavors and team budgets can be validated the same way.</span></li><li><a class="timestamp" href="https://www.youtube.com/watch?v=3UKWm4F53yM&amp;t=820s" aria-label="Watch at 13:40">13:40</a> <span>He walks through an example in which a Metaflow flow asking for eight GPUs on the gpu-prod queue with a test branch label is denied by Kyverno, while the same request to gpu-test at 1:30 a.m. UTC meets the branch and time-window conditions and is accepted.</span></li></ol></section>
+<section><h2>Projects and tools mentioned</h2><div class="tags"><strong>Projects:</strong> <a class="tag project-tag" href="../technologies/argo-workflows-206be1f0f562.html">Argo Workflows</a><a class="tag project-tag" href="../technologies/common-expression-language-087472d4b6a1.html">Common Expression Language</a><a class="tag project-tag" href="../technologies/elastic-fabric-adapter-ec5aee5cb4cc.html">Elastic Fabric Adapter</a><a class="tag project-tag" href="../technologies/kubernetes-94abcb2d2773.html">Kubernetes</a><a class="tag project-tag" href="../technologies/kueue-5798625f00ad.html">Kueue</a><a class="tag project-tag" href="../technologies/kyverno-6900ead2739f.html">Kyverno</a><a class="tag project-tag" href="../technologies/metaflow-b44d64dfe4ea.html">Metaflow</a></div></section></article>
+</main>
+<footer class="shell"><span>KubeCon + CloudNativeCon North America 2026</span><span>Just the talks. No tracking. No external assets.</span>
+<p class="disclaimer">Unofficial guide made with a Devin Bot for Kubesimplify. Not affiliated with CNCF or the Linux Foundation. Talks and recordings belong to their speakers and CNCF.</p></footer>
+</body>
+</html>
